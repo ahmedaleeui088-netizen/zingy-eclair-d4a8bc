@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ملخص ويكيبيديا السريع</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="google-adsense-account" content="ca-pub-8109190062462630">
+</head>
+<body>
+
+    <div class="container">
+        <h1>مُلخص ويكيبيديا</h1>
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="ابحث عن موضوع...">
+            <button onclick="summarize()">لخص الآن</button>
+        </div>
+
+        <div id="contentArea">
+            </div>
+    </div>
+    <div class="trending-topics">
+    <h3>مواضيع شائعة للتلخيص:</h3>
+    <div class="chips">
+        <span onclick="quickSearch('تاريخ تونس')">تاريخ تونس</span>
+        <span onclick="quickSearch('الذكاء الاصطناعي')">الذكاء الاصطناعي</span>
+        <span onclick="quickSearch('كأس العالم')">كأس العالم</span>
+        <span onclick="quickSearch('ابن خلدون')">ابن خلدون</span>
+    </div>
+</div>
+<footer>
+    <div class="footer-links">
+        <a href="#" onclick="showPrivacy()">سياسة الخصوصية</a>
+        <a href="#" onclick="showContact()">اتصل بنا</a>
+    </div>
+    <p>© 2026 ملخص ويكيبيديا السريع. جميع الحقوق محفوظة.</p>
+</footer>
+
+<div id="legalModal" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal()">&times;</span>
+        <div id="modalBody"></div>
+    </div>
+</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
